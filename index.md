@@ -1,5 +1,4 @@
-
-## What ⚡
+# What is ArkVault
 ArkVault is a native macOS application for managing a Vaultwarden or self-hosted Bitwarden vaults. It was built out of frustration with some technical, design and layout aspects of the standard clients for Bitwarden — and LastPass or 1Pass, for that matter. 
 ## Why 🤷‍♂️
 Bitwarden is trusted tool for storing passwords but the default Bitwarden apps for actually interacting with these passwords are weak at helping with password organization. Ultimately, for me, this meant that new passwords were collected but rarely reviewed, updated properly or pruned. It was a mess that ultimately contracted the promise of password managers: To save me time.
