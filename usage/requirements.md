@@ -1,5 +1,6 @@
 # Requirements
 
+SPass requires macOS 26 or later and a Vaultwarden or self-hosted Bitwarden server. ==🔴It does not currently connect to Bitwarden-hosted cloud accounts.==
 ## Get connected
 2. Install SPass on macOS 26 or later. The project's [installation guide](https://github.com/arkvault/arkvault#install) links to Homebrew and release downloads.
 3. Have your Vaultwarden or self-hosted Bitwarden server URL and account credentials ready.

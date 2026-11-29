@@ -24,22 +24,20 @@ Ark vault works to fix these problems via the methods detailed in the pages link
 
 ## Using ArkVault 📋
 
-- [Archive](/usage/archive)
+- [Requirements](/usage/requirements)
+- Organizing passwords
+- [Relative Time](/usage/time-ago)
+- [Archive Passwords](/usage/archive)
+- [Favorites](/usage/favoriting)
 - [Attachments](/usage/attachments)
 - [Autofill Suggestions](/usage/autofill-suggestion)
-- [Favorites](/usage/favoriting)
-- [Future Ideas](/usage/future-ideas)
 - [Keyboard Shortcuts](/usage/keyboard-shortcuts)
 - [Quick Edit](/usage/quick-edit)
-- [Requirements](/usage/requirements)
+- [TOP](/usage/top)
 - [Settings](/usage/settings)
-- [Relative Time](/usage/time-ago)
 - [Tool Recommendations](/usage/tool-recommendations)
-- [Top](/usage/top)
+- [Future Ideas](/usage/future-ideas)
 - [Trash](/usage/trash)
-
-
-
 
 ## Details 📋
 - Problems with Bitwarden design (and others)

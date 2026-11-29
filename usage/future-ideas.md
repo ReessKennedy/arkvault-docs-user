@@ -1,0 +1,2 @@
+# Future ideas
+iOS - We probably won’t build an iOS version of this app. Password lookups on mobile are about search and despite not being native, Bitwarden’s client is okay for that. ArkVault solves the problem of organization, which is a very macOS thing. 

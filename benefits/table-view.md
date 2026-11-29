@@ -6,4 +6,7 @@ Use the view menu to show or hide columns and choose whether the selected item's
 
 This spreadsheet-like overview is SPass's signature workflow: see useful metadata for many entries together, sort by the field you care about, and keep the selected item's detail nearby. Other password managers also offer list views and sorting, and product interfaces change over time; the comparison file focuses on this specific configurable, multi-column workflow.
 
+Table issue
+The first limitation for every user is the lack of a “table view” that allow you to quickly scan and redorder all your password by all the pieces of meta information stored. The lack of this view for a database of hundreds of passwords is not just aesthetics. It becomes a serious data management limitation for a world that just wants to store everything in a spreadsheet or table view. Below is a deeper dive on the problems with this view not being a part of the default apps for Bitwarden (and other major Password apps) and how we solved it for macOS users!
+
 
