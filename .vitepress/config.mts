@@ -87,7 +87,7 @@ export default defineConfig({
     outline: [2, 3],
     footer: {
       message: 'ArkVault is not affiliated with Bitwarden, Inc. or the Vaultwarden project on github.',
-      copyright: 'Ark Vault User Guide',
+      copyright: 'Made by Akesra',
     },
   },
 })
