@@ -85,7 +85,6 @@ export default defineConfig({
       },
     ],
     outline: [2, 3],
-    socialLinks: [{ icon: 'github', link: 'https://github.com/arkvault/arkvault' }],
     footer: {
       message: 'ArkVault is not affiliated with Bitwarden, Inc. or the Vaultwarden project on github.',
       copyright: 'Ark Vault User Guide',

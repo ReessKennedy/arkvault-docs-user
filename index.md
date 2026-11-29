@@ -18,10 +18,6 @@ hero:
     - theme: alt
       text: Read the guide
       link: /overview.html
-    - theme: alt
-      text: GitHub
-      link: https://github.com/arkvault/arkvault
-
 features:
   - icon: 🗂️
     title: Table Feel!
