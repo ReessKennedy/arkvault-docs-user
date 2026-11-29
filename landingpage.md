@@ -7,7 +7,7 @@ pageClass: arkvault-landing
 hero:
   name: ArkVault
   text: Master your passwords
-  tagline: Bring your self-hosted Bitwarden or Vaultwarden vault to your Mac. Sort logins side by side, spot old entries, and update them in place.
+  tagline: Overcome password overwhelm with a flexible spreadsheet-like table view, quick-edit enhancements, and a native macOS app that's only 9.5 MB and can run all day with minimal memory impact.
   image:
     src: 'https://files.surgolink.com/?i=3bhnty'
     alt: ArkVault logo
