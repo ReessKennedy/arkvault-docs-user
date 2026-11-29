@@ -71,6 +71,13 @@ export default defineConfig({
               { text: 'Trash', link: '/usage/trash' },
             ],
           },
+          {
+            text: 'Resources',
+            items: [
+              { text: 'Password Overwhelm', link: '/resources/password-overwhelm' },
+              { text: 'Security Incidents', link: '/resources/security-incidents' },
+            ],
+          },
         ],
       },
     ],
