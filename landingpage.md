@@ -6,7 +6,7 @@ pageClass: arkvault-landing
 
 hero:
   name: ArkVault
-  text: Your passwords, in order.
+  text: Master your passwords
   tagline: Bring your self-hosted Bitwarden or Vaultwarden vault to your Mac. Sort logins side by side, spot old entries, and update them in place.
   image:
     src: 'https://files.surgolink.com/?i=3bhnty'
