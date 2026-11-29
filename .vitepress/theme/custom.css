@@ -17,3 +17,7 @@
 .arkvault-landing .VPFeatures {
   margin-top: 32px;
 }
+
+.arkvault-landing .VPNavBarSearch {
+  display: none;
+}
