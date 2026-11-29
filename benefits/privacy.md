@@ -1,0 +1,3 @@
+# Privacy … 
+
+SPass sends no telemetry or analytics and has no SPass-operated server. Vault encryption and decryption happen locally. Session credentials are stored in the macOS Keychain; vault contents are decrypted in memory while unlocked. Lock with **⌘L**; the vault also locks when macOS sleeps, the screen locks, or the screensaver starts. 
