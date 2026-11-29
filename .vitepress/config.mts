@@ -39,8 +39,6 @@ export default defineConfig({
           { text: 'Trash', link: '/usage/trash' },
         ],
       },
-      { text: 'User Guide', link: '/guides/user-guide' },
-      { text: 'Comparisons', link: '/comparisons/' },
     ],
     sidebar: [
       {
@@ -74,8 +72,6 @@ export default defineConfig({
               { text: 'Trash', link: '/usage/trash' },
             ],
           },
-          { text: 'User Guide', link: '/guides/user-guide' },
-          { text: 'Comparisons', link: '/comparisons/' },
         ],
       },
     ],
