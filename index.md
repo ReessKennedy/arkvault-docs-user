@@ -19,17 +19,17 @@ hero:
       text: Read the guide
       link: /overview.html
 features:
-  - icon: 🗂️
-    title: Table Feel!
+  - icon: 📊
+    title: Table View!
     details: View your vault in a familiar spreadsheet-like layout, sort by recent additions, and keep your passwords organized and up to date.
     link: /benefits/table-view.html
-  - icon: 🪶
+  - icon: ☀️
     title: Keep it open all day
     details: At about 9 MB, ArkVault is a fraction of the nearly 400 MB Bitwarden desktop client and uses much less memory and energy, so you can leave it open all day.
     link: /benefits/native-lightweight.html
-  - icon: 🌐
+  - icon: 🛡️
     title: Open source reliability
-    details: The open-source foundation behind ArkVault has never been involved in a major security incident. See how major password providers compare.
+    details: The server and storage technology behind ArkVault is completely open source and has never been involved in a major security incident. Review how major password providers compare.
     link: /resources/security-incidents.html
   - icon: 🔐
     title: Local decryption
