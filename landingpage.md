@@ -13,7 +13,7 @@ hero:
     alt: ArkVault logo
   actions:
     - theme: brand
-      text: Connect your vault
+      text: Try it out
       link: /usage/requirements.html
     - theme: alt
       text: Read the guide
