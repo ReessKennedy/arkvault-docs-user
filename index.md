@@ -29,12 +29,11 @@ Ark vault works to fix these problems via the methods detailed in the pages link
 - [Archive Passwords](/usage/archive)
 - [Favorites](/usage/favoriting)
 - [Attachments](/usage/attachments) <- great new feature we incorporated
-- [Autofill Suggestions](/usage/autofill-suggestion)
 - [Keyboard Shortcuts](/usage/keyboard-shortcuts)
 - [Quick Edit](/usage/quick-edit)
 - [TOP](/usage/top)
 - [Settings](/usage/settings)
-- [Tool Recommendations](/usage/tool-recommendations)
+- [Browser Extension](/usage/browser-extension)
 - [Future Ideas](/usage/future-ideas)
 - [Trash](/usage/trash)
 

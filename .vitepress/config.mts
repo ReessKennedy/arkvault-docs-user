@@ -24,7 +24,6 @@ export default defineConfig({
         items: [
           { text: 'Archive', link: '/usage/archive' },
           { text: 'Attachments', link: '/usage/attachments' },
-          { text: 'Autofill Suggestions', link: '/usage/autofill-suggestion' },
           { text: 'Favorites', link: '/usage/favoriting' },
           { text: 'Future Ideas', link: '/usage/future-ideas' },
           { text: 'Keyboard Shortcuts', link: '/usage/keyboard-shortcuts' },
@@ -32,7 +31,7 @@ export default defineConfig({
           { text: 'Requirements', link: '/usage/requirements' },
           { text: 'Settings', link: '/usage/settings' },
           { text: 'Relative Time', link: '/usage/time-ago' },
-          { text: 'Tool Recommendations', link: '/usage/tool-recommendations' },
+          { text: 'Browser Extension', link: '/usage/browser-extension' },
           { text: 'Top', link: '/usage/top' },
           { text: 'Trash', link: '/usage/trash' },
         ],
@@ -60,7 +59,6 @@ export default defineConfig({
             items: [
               { text: 'Archive', link: '/usage/archive' },
               { text: 'Attachments', link: '/usage/attachments' },
-              { text: 'Autofill Suggestions', link: '/usage/autofill-suggestion' },
               { text: 'Favorites', link: '/usage/favoriting' },
               { text: 'Future Ideas', link: '/usage/future-ideas' },
               { text: 'Keyboard Shortcuts', link: '/usage/keyboard-shortcuts' },
@@ -68,7 +66,7 @@ export default defineConfig({
               { text: 'Requirements', link: '/usage/requirements' },
               { text: 'Settings', link: '/usage/settings' },
               { text: 'Relative Time', link: '/usage/time-ago' },
-              { text: 'Tool Recommendations', link: '/usage/tool-recommendations' },
+              { text: 'Browser Extension', link: '/usage/browser-extension' },
               { text: 'Top', link: '/usage/top' },
               { text: 'Trash', link: '/usage/trash' },
             ],

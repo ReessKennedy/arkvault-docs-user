@@ -1,4 +1,4 @@
-# Browser Extensions
+# Browser Extension
 
 
 Bitwarden provides free browser extensions that allow users to access their vault, autofill credentials, generate passwords, and save new logins directly from their web browser.
