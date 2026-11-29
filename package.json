@@ -1,0 +1,19 @@
+{
+  "name": "spass-user-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview",
+    "deploy": "wrangler pages deploy .vitepress/dist --project-name spass-user-guide"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "wrangler": "^4.169.0"
+  },
+  "overrides": {
+    "vite": "^6.4.6"
+  }
+}
