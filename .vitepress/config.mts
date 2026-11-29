@@ -12,6 +12,7 @@ export default defineConfig({
     },
     nav: [
       { text: 'Home', link: '/' },
+      { text: 'About ArkVault', link: '/landingpage.html' },
       {
         text: 'Benefits',
         items: [
