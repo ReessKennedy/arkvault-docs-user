@@ -20,10 +20,10 @@ npm run docs:preview
 
 ## Cloudflare deployment under `/vault/docs/`
 
-This site is built by Cloudflare Pages and served below the existing `arksor.com` site at:
+This site is built by Cloudflare Pages and served below the existing `arkesra.com` site at:
 
 ```text
-https://www.arksor.com/vault/docs/
+https://www.arkesra.com/vault/docs/
 ```
 
 ### 1. Configure the Pages project
@@ -42,7 +42,7 @@ See Cloudflare's [Pages build configuration](https://developers.cloudflare.com/p
 
 ### 2. Create a Worker for the subdirectory route
 
-A Pages hostname does not automatically mount a site below a path on another hostname. Create a small Worker in the `arksor.com` zone and have it proxy only the documentation path to the Pages hostname. The Worker strips `/vault/docs` before fetching Pages, because Pages serves the generated site from its own root. Cloudflare's [Workers dashboard quickstart](https://developers.cloudflare.com/workers/get-started/dashboard/) covers creating and deploying a Worker from the dashboard.
+A Pages hostname does not automatically mount a site below a path on another hostname. Create a small Worker in the `arkesra.com` zone and have it proxy only the documentation path to the Pages hostname. The Worker strips `/vault/docs` before fetching Pages, because Pages serves the generated site from its own root. Cloudflare's [Workers dashboard quickstart](https://developers.cloudflare.com/workers/get-started/dashboard/) covers creating and deploying a Worker from the dashboard.
 
 Use this Module Worker code, replacing the Pages hostname if the project name changes:
 
@@ -83,8 +83,8 @@ This maps requests as follows:
 In the Worker settings, add both routes below so the path works with and without its trailing slash:
 
 ```text
-www.arksor.com/vault/docs
-www.arksor.com/vault/docs/*
+www.arkesra.com/vault/docs
+www.arkesra.com/vault/docs/*
 ```
 
 Leave requests outside `/vault/docs` on the existing site. Cloudflare evaluates the most specific matching route first, and route paths are case-sensitive.
@@ -95,8 +95,8 @@ See the Cloudflare documentation for [Workers Routes](https://developers.cloudfl
 
 After the Pages build and Worker route are active, check the following URLs:
 
-- `https://www.arksor.com/vault/docs/`
-- `https://www.arksor.com/vault/docs/overview.html`
-- `https://www.arksor.com/vault/docs/assets/`
+- `https://www.arkesra.com/vault/docs/`
+- `https://www.arkesra.com/vault/docs/overview.html`
+- `https://www.arkesra.com/vault/docs/assets/`
 
 The first two should return documentation pages through the main domain. The browser's developer tools should show JavaScript and CSS requests under `/vault/docs/assets/` returning successfully.
