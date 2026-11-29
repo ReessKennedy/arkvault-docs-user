@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: 'ArkVault User Guide',
   description: 'Guides to using ArkVault, a native macOS client for Vaultwarden and self-hosted Bitwarden.',
-  base: '/vault/docs/',
+  base: '/vault/',
   cleanUrls: false,
   lastUpdated: true,
   themeConfig: {
