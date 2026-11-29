@@ -1,0 +1,9 @@
+/* Keep sidebar pages flush with their section labels, matching the VuePress-style layout. */
+.VPSidebarItem.level-1 .items,
+.VPSidebarItem.level-2 .items,
+.VPSidebarItem.level-3 .items,
+.VPSidebarItem.level-4 .items,
+.VPSidebarItem.level-5 .items {
+  border-left: 0;
+  padding-left: 0;
+}
