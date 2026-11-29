@@ -1,32 +1,25 @@
 
 ## What ⚡
-ArkVault is a native macOS application that helps you better organize, sort, manage and update your saved passwords. 
-
-It was built out of frustration with the functionality, layout and tech stack of the standard clients for Bitwarden — and LastPass or 1Pass, for that matter. 
-
-ArkVault connects with the standard Bitwarden cloud run by the original develoers or self-hosted Bitwarden or Vaultwarden installs. 
+ArkVault is a native macOS application for managing a Vaultwarden or self-hosted Bitwarden vaults. It was built out of frustration with some technical, design and layout aspects of the standard clients for Bitwarden — and LastPass or 1Pass, for that matter. 
 ## Why 🤷‍♂️
-Bitwarden is trusted tool for storing passwords but the default Bitwarden apps for actually interacting with these passwords are weak at helping with password organization.
+Bitwarden is trusted tool for storing passwords but the default Bitwarden apps for actually interacting with these passwords are weak at helping with password organization. Ultimately, for me, this meant that new passwords were collected but rarely reviewed, updated properly or pruned. It was a mess that ultimately contracted the promise of password managers: To save me time.
 
-Ultimately, for me, this meant that new passwords were collected but never mantained or pruned. It was a mess that ultimately contracted the promise of password managers: To save me time!
+Bitwardens multiplatform apps are written in Electron, a very resource-heavy tech stack that makes keeping your password app open all day while you work an unecessary drain on resources. (For quick comparison ArkVault’s actual application size is 9.5MB while Bitwarden is 360MB.) 
 
-Bitwardens multiplatform apps also yields a very resource-heavy tech stack that makes keeping your password app open all day while you work an unecessary drain on resources. 
-
-Ark vault works to fix these problems via the methods detailed in the pages linked to below. 
+ArkVault works to fix these problems via the methods detailed in the pages linked to below. 
 
 ### Benefits: 
-- [Table view](/benefits/table-view)
-- [Native and low memory](/benefits/native-lightweight)
-- [Open source](/benefits/open-source)
-- [Privacy](/benefits/privacy)
+- [Table view](/benefits/table-view) <- Fixing the organizational issues
+- [Native and low memory](/benefits/native-lightweight) <- Fixing the resource issue
+- [Open source](/benefits/open-source) <- Mantaining what makes Bitwarden server reliable in the first place. 
+- [Privacy](/benefits/privacy) 
 - [Track record](/benefits/track-record)
-
 ## Using ArkVault 📋
 
 - [Requirements](/usage/requirements)
 - Organizing passwords
-- [Relative Time](/usage/time-ago)
-- [Archive Passwords](/usage/archive)
+- [Relative Time](/usage/time-ago) <- Unique addition to ArkVault to make password cronology easier
+- [Archive Passwords](/usage/archive) <- solid new Bitwarden core feature added to ArkVault
 - [Favorites](/usage/favoriting)
 - [Attachments](/usage/attachments) <- great new feature we incorporated
 - [Keyboard Shortcuts](/usage/keyboard-shortcuts)
