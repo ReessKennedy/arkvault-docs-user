@@ -12,7 +12,7 @@ export default defineConfig({
     },
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'About ArkVault', link: '/landingpage.html' },
+      { text: 'Overview', link: '/overview.html' },
       {
         text: 'Benefits',
         items: [
@@ -26,25 +26,25 @@ export default defineConfig({
       {
         text: 'Using ArkVault',
         items: [
+          { text: 'Requirements', link: '/usage/requirements' },
+          { text: 'Browser Extensions', link: '/usage/browser-extension' },
+          { text: 'Settings', link: '/usage/settings' },
           { text: 'Archive', link: '/usage/archive' },
           { text: 'Attachments', link: '/usage/attachments' },
           { text: 'Favorites', link: '/usage/favoriting' },
-          { text: 'Future Ideas', link: '/usage/future-ideas' },
           { text: 'Keyboard Shortcuts', link: '/usage/keyboard-shortcuts' },
           { text: 'Quick Edit', link: '/usage/quick-edit' },
-          { text: 'Requirements', link: '/usage/requirements' },
-          { text: 'Settings', link: '/usage/settings' },
           { text: 'Relative Time', link: '/usage/time-ago' },
-          { text: 'Browser Extension', link: '/usage/browser-extension' },
-          { text: 'Top', link: '/usage/top' },
+          { text: 'TOTP', link: '/usage/totp' },
           { text: 'Trash', link: '/usage/trash' },
+          { text: 'Future Ideas', link: '/usage/future-ideas' },
         ],
       },
     ],
     sidebar: [
       {
         text: 'Overview',
-        link: '/',
+        link: '/overview.html',
       },
       {
         text: 'Benefits',
@@ -61,18 +61,18 @@ export default defineConfig({
         text: 'Using ArkVault',
         collapsed: false,
         items: [
+          { text: 'Requirements', link: '/usage/requirements' },
+          { text: 'Browser Extensions', link: '/usage/browser-extension' },
+          { text: 'Settings', link: '/usage/settings' },
           { text: 'Archive', link: '/usage/archive' },
           { text: 'Attachments', link: '/usage/attachments' },
           { text: 'Favorites', link: '/usage/favoriting' },
-          { text: 'Future Ideas', link: '/usage/future-ideas' },
           { text: 'Keyboard Shortcuts', link: '/usage/keyboard-shortcuts' },
           { text: 'Quick Edit', link: '/usage/quick-edit' },
-          { text: 'Requirements', link: '/usage/requirements' },
-          { text: 'Settings', link: '/usage/settings' },
           { text: 'Relative Time', link: '/usage/time-ago' },
-          { text: 'Browser Extension', link: '/usage/browser-extension' },
-          { text: 'Top', link: '/usage/top' },
+          { text: 'TOTP', link: '/usage/totp' },
           { text: 'Trash', link: '/usage/trash' },
+          { text: 'Future Ideas', link: '/usage/future-ideas' },
         ],
       },
       {
