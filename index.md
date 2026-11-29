@@ -1,4 +1,3 @@
-# ArkVault
 
 ## What ⚡
 ArkVault is a native macOS application that helps you better organize, sort, manage and update your saved passwords. 
@@ -29,7 +28,7 @@ Ark vault works to fix these problems via the methods detailed in the pages link
 - [Relative Time](/usage/time-ago)
 - [Archive Passwords](/usage/archive)
 - [Favorites](/usage/favoriting)
-- [Attachments](/usage/attachments)
+- [Attachments](/usage/attachments) <- great new feature we incorporated
 - [Autofill Suggestions](/usage/autofill-suggestion)
 - [Keyboard Shortcuts](/usage/keyboard-shortcuts)
 - [Quick Edit](/usage/quick-edit)
@@ -38,6 +37,10 @@ Ark vault works to fix these problems via the methods detailed in the pages link
 - [Tool Recommendations](/usage/tool-recommendations)
 - [Future Ideas](/usage/future-ideas)
 - [Trash](/usage/trash)
+
+## More
+Bitwarden supplies many more resources that are helpful: 
+- https://bitwarden.com/resources/
 
 ## Details 📋
 - Problems with Bitwarden design (and others)
