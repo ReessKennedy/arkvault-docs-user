@@ -42,7 +42,6 @@ export default defineConfig({
     ],
     sidebar: [
       {
-        text: 'SPass User Guide',
         items: [
           { text: 'Overview', link: '/' },
           {
