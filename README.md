@@ -1,6 +1,6 @@
-# SPass User Guide
+# ArkVault User Guide
 
-This repository contains the VitePress source for the SPass user guide. The site is configured for the `/vault/docs/` URL path on the main website.
+This repository contains the VitePress source for the ArkVault user guide. The site is configured for the `/vault/docs/` URL path on the main website.
 
 ## Local development
 

@@ -1,7 +1,6 @@
 # Totp
 
-If a login has a TOTP setup, SPass displays its rotating one-time code in the item and in **Codes** in the sidebar. Use **⌃⌘C** to copy the current code; the clipboard clears after 30 seconds. The app does not reveal or copy the underlying TOTP seed.
-
+If a login has a TOTP setup, ArkVault displays its rotating one-time code in the item and in **Codes** in the sidebar. Use **⌃⌘C** to copy the current code; the clipboard clears after 30 seconds. The app does not reveal or copy the underlying TOTP seed.
 
 Bitwarden includes an integrated authenticator that generates time-based one-time passwords (TOTP) for accounts that use two-factor authentication (2FA).
 
