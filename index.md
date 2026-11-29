@@ -7,17 +7,37 @@ It was built out of frustration with the functionality, layout and tech stack of
 
 ArkVault connects with the standard Bitwarden cloud run by the original develoers or self-hosted Bitwarden or Vaultwarden installs. 
 ## Why 🤷‍♂️
-Password managers are supposed to save users time and improve security but mine started to feel like it was wasting me time and not living up the promise. 
+Bitwarden is trusted tool for storing passwords but the default Bitwarden apps for actually interacting with these passwords are weak at helping with password organization.
 
-Bitwarden is trusted tool for storing passwords but the default Bitwarden apps for actually interacting with these safely-stored passwords are weak at helping with password organization and updating. The multiplatform applications are also built with a very resource-heavy tech stack that makes keeping your password app open all day while you work an unecessary drain on resources. 
+Ultimately, for me, this meant that new passwords were collected but never mantained or pruned. It was a mess that ultimately contracted the promise of password managers: To save me time!
 
-### Benefits
+Bitwardens multiplatform apps also yields a very resource-heavy tech stack that makes keeping your password app open all day while you work an unecessary drain on resources. 
 
+Ark vault works to fix these problems via the methods detailed in the pages linked to below. 
+
+### Benefits: 
+- [Table view](/benefits/table-view)
 - [Native and low memory](/benefits/native-lightweight)
 - [Open source](/benefits/open-source)
 - [Privacy](/benefits/privacy)
-- [Table view](/benefits/table-view)
 - [Track record](/benefits/track-record)
+
+## Using ArkVault 📋
+
+- [Archive](/usage/archive)
+- [Attachments](/usage/attachments)
+- [Autofill Suggestions](/usage/autofill-suggestion)
+- [Favorites](/usage/favoriting)
+- [Future Ideas](/usage/future-ideas)
+- [Keyboard Shortcuts](/usage/keyboard-shortcuts)
+- [Quick Edit](/usage/quick-edit)
+- [Requirements](/usage/requirements)
+- [Settings](/usage/settings)
+- [Relative Time](/usage/time-ago)
+- [Tool Recommendations](/usage/tool-recommendations)
+- [Top](/usage/top)
+- [Trash](/usage/trash)
+
 
 
 
@@ -29,9 +49,4 @@ Bitwarden is trusted tool for storing passwords but the default Bitwarden apps f
 - How many passwords do people have? 
 
 
-## Start here
 
-- [Read the user guide](/guides/user-guide) to connect your vault, browse and edit items, and learn the core features.
-- [Compare the table workflow](/comparisons/) with the public product information for Bitwarden, LastPass, and 1Password.
-
-## 
