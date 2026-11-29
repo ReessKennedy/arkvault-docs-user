@@ -18,6 +18,9 @@ hero:
     - theme: alt
       text: Read the guide
       link: /
+    - theme: alt
+      text: GitHub
+      link: https://github.com/arkvault/arkvault
 
 features:
   - icon: 🗂️
